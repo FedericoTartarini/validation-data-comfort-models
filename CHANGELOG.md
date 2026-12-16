@@ -11,6 +11,8 @@ files follow.
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-16
+
 ### Changed
 - `ts_ankle_draft`: both cases now use `vr` = 0.1 m/s (0.328 fps) instead of
   0.2 m/s (0.656 fps), and `ppd_ad` is 14.8 and 19.1 instead of 18.5 and 23.5.
