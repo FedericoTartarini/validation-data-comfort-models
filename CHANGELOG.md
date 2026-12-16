@@ -11,6 +11,15 @@ files follow.
 
 ## [Unreleased]
 
+### Changed
+- `ts_ankle_draft`: both cases now use `vr` = 0.1 m/s (0.328 fps) instead of
+  0.2 m/s (0.656 fps), and `ppd_ad` is 14.8 and 19.1 instead of 18.5 and 23.5.
+  ASHRAE 55-2023 applies the ankle draft limit only up to 0.1 m/s, because above
+  that it uses the elevated air speed method (Section 5.3.5.3, exception, and
+  Normative Appendix D1). 0.2 m/s was the 2020 threshold (pythermalcomfort#588).
+  Implementations that still allow 0.2 m/s pass the new cases, and
+  implementations limited to 0.1 m/s fail the old ones.
+
 ## [1.1.0] - 2026-10-31
 
 ### Changed
