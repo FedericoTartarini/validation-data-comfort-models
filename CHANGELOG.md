@@ -11,6 +11,16 @@ files follow.
 
 ## [Unreleased]
 
+### Added
+- `ts_stolwijk`: the 15 exposures that Joshi et al. (2025) used to validate their
+  Python version of the Stolwijk 25-node model (pythermalcomfort#389). Each case
+  holds the conditions of every phase, the trunk core and mean skin temperature
+  that their code returns every minute, the temperatures measured on people, and
+  the root mean square error they publish for the case. A case is a time series,
+  so its inputs and outputs are lists, and it carries the extra keys `name`,
+  `case`, `scored_by_joshi_2025`, `measurements` and `rmse_reference`. Built from
+  https://github.com/Joshi-Ankit/stolwijk2024-model at commit `ea86dd0`.
+
 ## [1.1.1] - 2026-12-16
 
 ### Changed
